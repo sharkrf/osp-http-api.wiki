@@ -139,7 +139,7 @@ Response:
 
 ### connector.cgi
 
-If you want to change openSPOT's active connector, you can POST a query to this CGI. *changed* is 1 if the active connector is changed. Returns currently active connector ID in *connector*.
+If you want to change openSPOT's active connector, you can POST a query to this CGI. *changed* is 1 if the active connector is changed.
 
 See *getstatus.cgi* for the valid connector IDs.
 
@@ -153,7 +153,7 @@ Response:
 ```json
 {
   "changed": 0,
-  "connector": 0
+  "active_connector": 0
 }
 ```
 
