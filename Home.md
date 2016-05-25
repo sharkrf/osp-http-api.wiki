@@ -317,7 +317,8 @@ Query (optional):
 ```json
 {
   "new_cc": 1,
-  "new_echo_id": 9999
+  "new_echo_id": 9999,
+  "new_transmit_idle_in_idle_tx_tdma_channel": 1
 }
 ```
 Response:
@@ -325,7 +326,8 @@ Response:
 {
   "changed": 1,
   "cc": 1,
-  "echo_id": 9999
+  "echo_id": 9999,
+  "transmit_idle_in_idle_tx_tdma_channel": 1
 }
 ```
 
