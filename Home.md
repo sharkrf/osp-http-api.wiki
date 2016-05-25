@@ -479,7 +479,8 @@ Query (optional):
   "new_recalibrate_temp_diff_in_celsius": 10,
   "new_recalibrate_rf_ic_temp_diff_in_celsius": 10,
   "new_temp_read_interval_in_sec": 10,
-  "new_temp_read_delay_in_sec_after_sync_lost": 10
+  "new_temp_read_delay_in_sec_after_sync_lost": 10,
+  "new_quick_calibrate_delay_in_sec_after_sync_lost": 10
 }
 ```
 Response:
@@ -492,6 +493,7 @@ Response:
   "recalibrate_rf_ic_temp_diff_in_celsius": 10,
   "temp_read_interval_in_sec": 10,
   "temp_read_delay_in_sec_after_sync_lost": 10,
+  "quick_calibrate_delay_in_sec_after_sync_lost": 10
 }
 ```
 
